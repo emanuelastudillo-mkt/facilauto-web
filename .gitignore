@@ -1,0 +1,14 @@
+# Las fuentes de valuación se procesan fuera del sitio público.
+/data/*
+!/data/config.json
+!/data/catalog.json
+!/data/site_meta.json
+/private-data-quality/
+*.pdf
+*.zip
+*.bin
+*.sql
+.env*
+.dev.vars*
+.wrangler/
+__pycache__/

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "release": {
+    "version": "1.11.0",
+    "updated_at": "2026-12-15",
+    "label": "Valuaciones protegidas · diciembre 2026"
+  },
+  "valuation_data": {
+    "market_period": "Diciembre 2026",
+    "dnrpa_valid_from": "01/12/2026"
+  },
+  "home_pulse": {
+    "title": "Pulso de valuaciones",
+    "period": "Diciembre 2026",
+    "subtitle": "Base FACIL AUTO · usados y 0 km",
+    "metrics": [
+      {
+        "label": "Cobertura actual",
+        "value": 15834,
+        "format": "number",
+        "caption": "vehículos y versiones disponibles para cotizar"
+      },
+      {
+        "label": "Comparación mensual",
+        "value": 18027,
+        "format": "number",
+        "caption": "precios comparables entre noviembre y diciembre"
+      },
+      {
+        "label": "Estabilidad de valores",
+        "value": 9.4,
+        "format": "percent",
+        "decimals": 1,
+        "caption": "sin cambios frente a noviembre"
+      }
+    ],
+    "note": "Análisis propio sobre la guía de diciembre, el catálogo público y 18.027 precios equivalentes del historial.",
+    "generated_at": "2026-12-08T00:33:53-03:00",
+    "market_rows": 6137
+  }
+}
